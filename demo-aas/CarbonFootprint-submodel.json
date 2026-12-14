@@ -1,0 +1,279 @@
+{
+ "modelType": "Submodel",
+ "id": "https://example.com/ids/sm/ChartDemoCarbonFootprint",
+ "idShort": "CarbonFootprint",
+ "kind": "Instance",
+ "semanticId": {
+  "type": "ExternalReference",
+  "keys": [
+   {
+    "type": "GlobalReference",
+    "value": "https://admin-shell.io/idta/CarbonFootprint/CarbonFootprint/1/0"
+   }
+  ]
+ },
+ "submodelElements": [
+  {
+   "modelType": "SubmodelElementList",
+   "idShort": "ProductCarbonFootprints",
+   "typeValueListElement": "SubmodelElementCollection",
+   "value": [
+    {
+     "modelType": "SubmodelElementCollection",
+     "semanticId": {
+      "type": "ExternalReference",
+      "keys": [
+       {
+        "type": "GlobalReference",
+        "value": "https://admin-shell.io/idta/CarbonFootprint/ProductCarbonFootprint/1/0"
+       }
+      ]
+     },
+     "value": [
+      {
+       "modelType": "SubmodelElementList",
+       "idShort": "PcfCalculationMethods",
+       "typeValueListElement": "Property",
+       "valueTypeListElement": "xs:string",
+       "value": [
+        {
+         "modelType": "Property",
+         "valueType": "xs:string",
+         "value": "EN 15804"
+        }
+       ]
+      },
+      {
+       "modelType": "Property",
+       "idShort": "PcfCO2eq",
+       "valueType": "xs:double",
+       "value": "12.5",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG855#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "Property",
+       "idShort": "ReferenceImpactUnitForCalculation",
+       "valueType": "xs:string",
+       "value": "piece",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG856#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "Property",
+       "idShort": "QuantityOfMeasureForCalculation",
+       "valueType": "xs:double",
+       "value": "1",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG857#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "SubmodelElementList",
+       "idShort": "LifeCyclePhases",
+       "typeValueListElement": "Property",
+       "valueTypeListElement": "xs:string",
+       "value": [
+        {
+         "modelType": "Property",
+         "valueType": "xs:string",
+         "value": "A1-A3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "modelType": "SubmodelElementCollection",
+     "semanticId": {
+      "type": "ExternalReference",
+      "keys": [
+       {
+        "type": "GlobalReference",
+        "value": "https://admin-shell.io/idta/CarbonFootprint/ProductCarbonFootprint/1/0"
+       }
+      ]
+     },
+     "value": [
+      {
+       "modelType": "SubmodelElementList",
+       "idShort": "PcfCalculationMethods",
+       "typeValueListElement": "Property",
+       "valueTypeListElement": "xs:string",
+       "value": [
+        {
+         "modelType": "Property",
+         "valueType": "xs:string",
+         "value": "EN 15804"
+        }
+       ]
+      },
+      {
+       "modelType": "Property",
+       "idShort": "PcfCO2eq",
+       "valueType": "xs:double",
+       "value": "4.2",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG855#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "Property",
+       "idShort": "ReferenceImpactUnitForCalculation",
+       "valueType": "xs:string",
+       "value": "piece",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG856#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "Property",
+       "idShort": "QuantityOfMeasureForCalculation",
+       "valueType": "xs:double",
+       "value": "1",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG857#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "SubmodelElementList",
+       "idShort": "LifeCyclePhases",
+       "typeValueListElement": "Property",
+       "valueTypeListElement": "xs:string",
+       "value": [
+        {
+         "modelType": "Property",
+         "valueType": "xs:string",
+         "value": "A4"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "modelType": "SubmodelElementCollection",
+     "semanticId": {
+      "type": "ExternalReference",
+      "keys": [
+       {
+        "type": "GlobalReference",
+        "value": "https://admin-shell.io/idta/CarbonFootprint/ProductCarbonFootprint/1/0"
+       }
+      ]
+     },
+     "value": [
+      {
+       "modelType": "SubmodelElementList",
+       "idShort": "PcfCalculationMethods",
+       "typeValueListElement": "Property",
+       "valueTypeListElement": "xs:string",
+       "value": [
+        {
+         "modelType": "Property",
+         "valueType": "xs:string",
+         "value": "EN 15804"
+        }
+       ]
+      },
+      {
+       "modelType": "Property",
+       "idShort": "PcfCO2eq",
+       "valueType": "xs:double",
+       "value": "7.8",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG855#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "Property",
+       "idShort": "ReferenceImpactUnitForCalculation",
+       "valueType": "xs:string",
+       "value": "piece",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG856#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "Property",
+       "idShort": "QuantityOfMeasureForCalculation",
+       "valueType": "xs:double",
+       "value": "1",
+       "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+         {
+          "type": "GlobalReference",
+          "value": "0173-1#02-ABG857#003"
+         }
+        ]
+       }
+      },
+      {
+       "modelType": "SubmodelElementList",
+       "idShort": "LifeCyclePhases",
+       "typeValueListElement": "Property",
+       "valueTypeListElement": "xs:string",
+       "value": [
+        {
+         "modelType": "Property",
+         "valueType": "xs:string",
+         "value": "B1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

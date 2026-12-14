@@ -1,0 +1,23 @@
+{
+ "modelType": "Submodel",
+ "id": "https://example.com/ids/sm/ChartDemoJsonArray",
+ "idShort": "JsonArrayDemo",
+ "kind": "Instance",
+ "submodelElements": [
+  {
+   "modelType": "Property",
+   "idShort": "JsonArray",
+   "valueType": "xs:string",
+   "value": "{\"Temperature\": [20, 21.5, 23, 22, 25, 24, 26], \"Humidity\": [40, 42, 41, 45, 43, 44, 47]}",
+   "semanticId": {
+    "type": "ExternalReference",
+    "keys": [
+     {
+      "type": "GlobalReference",
+      "value": "http://iese.fraunhofer.de/prop_jsonarray"
+     }
+    ]
+   }
+  }
+ ]
+}

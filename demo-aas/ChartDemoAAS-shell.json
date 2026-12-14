@@ -1,0 +1,29 @@
+{
+ "modelType": "AssetAdministrationShell",
+ "id": "https://example.com/ids/aas/ChartDemoAAS",
+ "idShort": "ChartDemoAAS",
+ "assetInformation": {
+  "assetKind": "Instance",
+  "globalAssetId": "https://example.com/ids/asset/ChartDemo"
+ },
+ "submodels": [
+  {
+   "type": "ModelReference",
+   "keys": [
+    {
+     "type": "Submodel",
+     "value": "https://example.com/ids/sm/ChartDemoCarbonFootprint"
+    }
+   ]
+  },
+  {
+   "type": "ModelReference",
+   "keys": [
+    {
+     "type": "Submodel",
+     "value": "https://example.com/ids/sm/ChartDemoJsonArray"
+    }
+   ]
+  }
+ ]
+}
